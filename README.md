@@ -4,7 +4,6 @@ This app automates and enhances the meeting workflow by using AI-powered agents 
 
 The app could be highly beneficial for software agencies, helping them generate well-structured project proposals for clients. By automating the information-gathering and proposal-writing process, agencies can save time and ensure consistency and quality in their client communications.
 
-The app is available online at: [http://salesllm-beanstalk-gh-app-env.eba-qcmdky2s.eu-central-1.elasticbeanstalk.com](http://salesllm-beanstalk-gh-app-env.eba-qcmdky2s.eu-central-1.elasticbeanstalk.com)
 
 ### Potential Use Cases:
 - **Project Proposal Creation:** Automatically generate well-structured project proposals based on input requirements.
@@ -52,8 +51,8 @@ project-root
 ## Running the App Locally with Docker
 1. Clone the repository:
 ```bash
-git clone https://github.com/your-repo.git
-cd your-repo
+git clone https://github.com/VassilisK2001/Sales-LLM-Agent.git
+cd Sales-LLM-Agent
 ```
 2.  Create a virtual environment:
 ```bash
@@ -69,6 +68,9 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 4. Create a `.env` file and add your environment variables:
+- **OpenAI:** [Get API Key](https://platform.openai.com/api-keys)
+- **Perplexity:** [Get API Key](https://www.perplexity.ai/account/api/group)
+- **SerpAPI:** [Get API Key](https://serpapi.com/manage-api-key)
 ```env
 OPENAI_API_KEY=your-openai-api-key
 PERPLEXITY_API_KEY=your-perplexity-api-key
@@ -94,17 +96,5 @@ docker run -dp 127.0.0.1:5000:5000 --env-file .env meeting-ai-agent
 ```
 9. Access the app at [http://127.0.0.1:5000](http://127.0.0.1:5000).
 
-## Deploying the App on AWS Elastic Beanstalk
-For detailed instructions on deploying a Dockerized app to AWS Elastic Beanstalk, refer to the official AWS documentation: [Deploying Docker Containers on Elastic Beanstalk](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/docker-quickstart.html).
 
-## Environment Variables Setup
-| Variable            | Description              |
-|---------------------|-------------------------|
-| `OPENAI_API_KEY`     | API key for OpenAI       |
-| `PERPLEXITY_API_KEY` | API key for Perplexity   |
-| `SERPAPI_API_KEY` | API key for testing langchain agents in jupyter notebook with Serpapi tool |
-| `FLASK_SECRET_KEY`   | Secret key for Flask sessions |
-
-## API Keys and Configuration
-Make sure to add the API keys in your `.env` file or set them in your cloud environment variables. These keys are required for the app’s AI functionality and secure session management.
 
