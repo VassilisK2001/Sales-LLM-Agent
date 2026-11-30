@@ -4,6 +4,12 @@ This app automates and enhances the meeting workflow by using AI-powered agents 
 
 The app could be highly beneficial for software agencies, helping them generate well-structured project proposals for clients. By automating the information-gathering and proposal-writing process, agencies can save time and ensure consistency and quality in their client communications.
 
+## Demo
+
+Turn a meeting brief into a downloadable Word proposal with a suggested solution, tech stack, and implementation timeline.
+
+![Sales LLM Agent demo showing a meeting brief submission and the generated Word proposal](./assets/demo.gif)
+
 
 ### Potential Use Cases:
 - **Project Proposal Creation:** Automatically generate well-structured project proposals based on input requirements.
