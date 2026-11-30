@@ -38,8 +38,7 @@ class DocumentGenerator:
         # Generate markdown from the agent output
         chat_completion = self.client.chat.completions.create(
             messages=[{"role": "user", "content": prompt}],
-            model="gpt-4", 
-            temperature=0.7,   
+            model="gpt-5.6-luna"   
         )
         markdown_content = chat_completion.choices[0].message.content 
 
